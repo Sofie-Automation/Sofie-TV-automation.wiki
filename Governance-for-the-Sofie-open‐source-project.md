@@ -4,4 +4,4 @@ The current list of participants in the process are BBC, EVS, NRK, Superfly.tv, 
 Until an official home for the project on the web is established, the public documentation of the governance process can be found here.
 
 ## Meeting summaries
-[2024-02-01 Introductory meeting](2024-02-01-meeting-summary)
+[2024-02-01 Introductory meeting](2024‐02‐01-Introductory-meeting)
