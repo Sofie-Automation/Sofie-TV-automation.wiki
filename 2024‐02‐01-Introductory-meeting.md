@@ -6,5 +6,5 @@ The agenda was loose, the purpose of the meeting was for the parties to get acqa
 It was decided to hold a new meeting, NRK will facilitate and send out a proposal for dates (tentatively in February) and a proposed agenda. A final invitation will be sent out when dates and agenda have been agreed upon.
 
 
-For NRK,
+For NRK,  
 Ola Christian Gundelsby
